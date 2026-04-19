@@ -1,0 +1,37 @@
+## .NET
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+*.user
+*.suo
+*.userprefs
+*.rsuser
+.vs/
+.vscode/
+.idea/
+
+## MonoGame content build cache
+[Cc]ontent/obj/
+[Cc]ontent/bin/
+
+## Build artefacts
+artifacts/
+publish/
+publish/**
+*.zip
+*.dmg
+*.pdb
+*.mdb
+*.log
+
+## OS
+.DS_Store
+Thumbs.db
+
+## Rider
+*.iml
+
+## Keep csproj files
+!*.csproj
+!*.slnx
